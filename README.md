@@ -1,1 +1,1 @@
-# NextJS-API-Resend-Email
+## NextJS API: Resend Email
